@@ -1,6 +1,6 @@
-# Gamini Sri Sanjeev — Upanayanam
+# Sri Sanjeev Gamini — Upanayanam
 
-A vector-illustrated invitation website for the Upanayanam (sacred thread / second birth) ceremony of **Gamini Sri Sanjeev**.
+A vector-illustrated invitation website for the Upanayanam (sacred thread / second birth) ceremony of **Sri Sanjeev Gamini**.
 
 Built with React, Vite, Tailwind CSS, Framer Motion, and Radix-based UI primitives (shadcn-style).
 

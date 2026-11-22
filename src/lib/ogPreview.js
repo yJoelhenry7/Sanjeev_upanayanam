@@ -22,11 +22,11 @@ export const BOT_UA =
 
 export function buildPreviewHtml({ origin, url, name }) {
   const title = name
-    ? `${name}, you are warmly invited to Gamini Sri Sanjeev’s Upanayanam`
-    : 'Gamini Sri Sanjeev — Upanayanam Invitation'
+    ? `${name}, you are warmly invited to Sri Sanjeev Gamini’s Upanayanam`
+    : 'Sri Sanjeev Gamini — Upanayanam Invitation'
   const description = name
     ? `${name}, join us for the sacred thread ceremony on Sunday, 29 November 2026 · Muhurtham 9:40 AM at Vabilisetty’s House, Bhimavaram.`
-    : 'You are warmly invited to the Upanayanam of Gamini Sri Sanjeev — Sunday, 29 November 2026 · Muhurtham 9:40 AM at Vabilisetty’s House, Bhimavaram.'
+    : 'You are warmly invited to the Upanayanam of Sri Sanjeev Gamini — Sunday, 29 November 2026 · Muhurtham 9:40 AM at Vabilisetty’s House, Bhimavaram.'
   const image = `${origin}/Family%20Ceremony%20Around%20Sacred%20Fire.png`
   const favicon = `${origin}/favicon-32.png`
 
@@ -38,7 +38,7 @@ export function buildPreviewHtml({ origin, url, name }) {
   <meta name="description" content="${escapeHtml(description)}" />
   <link rel="icon" href="${favicon}" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Gamini Sri Sanjeev — Upanayanam" />
+  <meta property="og:site_name" content="Sri Sanjeev Gamini — Upanayanam" />
   <meta property="og:title" content="${escapeHtml(title)}" />
   <meta property="og:description" content="${escapeHtml(description)}" />
   <meta property="og:url" content="${escapeHtml(url)}" />

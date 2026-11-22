@@ -25,7 +25,7 @@ function inviteUrl(origin, name) {
 }
 
 function whatsappMessage(name, url) {
-  return `${name}, you are warmly invited to Gamini Sri Sanjeev’s Upanayanam.\n\nSunday, 29 November 2026 · Muhurtham 9:40 AM\nVabilisetty’s House, Bhimavaram\n\nOpen your invite:\n${url}`
+  return `${name}, you are warmly invited to Sri Sanjeev Gamini’s Upanayanam.\n\nSunday, 29 November 2026 · Muhurtham 9:40 AM\nVabilisetty’s House, Bhimavaram\n\nOpen your invite:\n${url}`
 }
 
 function whatsappShareUrl(name, url) {

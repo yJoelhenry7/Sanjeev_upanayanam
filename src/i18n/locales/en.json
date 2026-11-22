@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "Gamini Sri Sanjeev — Upanayanam Invitation",
-    "description": "You are warmly invited to the Upanayanam of Gamini Sri Sanjeev — Sunday, 29 November 2026 · Muhurtham 9:40 AM at Vabilisetty’s House, Bhimavaram.",
-    "shareTitle": "Gamini Sri Sanjeev — Upanayanam Invitation",
-    "shareTitleNamed": "{{name}}, you are warmly invited to Gamini Sri Sanjeev’s Upanayanam",
-    "shareDescription": "You are warmly invited to the Upanayanam of Gamini Sri Sanjeev — Sunday, 29 November 2026 · Muhurtham 9:40 AM at Vabilisetty’s House, Bhimavaram.",
+    "title": "Sri Sanjeev Gamini — Upanayanam Invitation",
+    "description": "You are warmly invited to the Upanayanam of Sri Sanjeev Gamini — Sunday, 29 November 2026 · Muhurtham 9:40 AM at Vabilisetty’s House, Bhimavaram.",
+    "shareTitle": "Sri Sanjeev Gamini — Upanayanam Invitation",
+    "shareTitleNamed": "{{name}}, you are warmly invited to Sri Sanjeev Gamini’s Upanayanam",
+    "shareDescription": "You are warmly invited to the Upanayanam of Sri Sanjeev Gamini — Sunday, 29 November 2026 · Muhurtham 9:40 AM at Vabilisetty’s House, Bhimavaram.",
     "shareDescriptionNamed": "{{name}}, join us for the sacred thread ceremony on Sunday, 29 November 2026 · Muhurtham 9:40 AM at Vabilisetty’s House, Bhimavaram."
   },
   "nav": {
-    "brand": "Sri Sanjeev",
+    "brand": "Sri Sanjeev Gamini",
     "ceremony": "The ceremony",
     "day": "The day",
     "venue": "Venue",
@@ -34,7 +34,7 @@
   "hero": {
     "invite": "You are warmly invited to",
     "inviteNamed": "{{name}}, you are warmly invited to",
-    "name": "Gamini Sri Sanjeev",
+    "name": "Sri Sanjeev Gamini",
     "subtitle": "celebrates his Upanayanam",
     "body": "Join our family as Sanjeev receives the sacred thread — a quiet, joyful morning of mantra, fire, and blessings.",
     "datetime": "Sunday, 29 November 2026 · Muhurtham 9:40 AM",
@@ -130,7 +130,7 @@
     "opensExternally": "Opens Google Forms in a new tab"
   },
   "footer": {
-    "name": "Gamini Sri Sanjeev",
+    "name": "Sri Sanjeev Gamini",
     "meta": "Upanayanam · 29 November 2026 · 9:40 AM",
     "note": "With love from the Gamini family. Thank you for walking with us on this sacred morning.",
     "ceremony": "Ceremony",
