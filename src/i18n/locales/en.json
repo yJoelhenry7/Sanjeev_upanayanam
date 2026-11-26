@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Sri Sanjeev Gamini — Upanayanam Invitation",
-    "description": "You are warmly invited to the Upanayanam of Sri Sanjeev Gamini — Sunday, 29 November 2026 · Muhurtham 9:40 AM at Vabilisetty’s House, Bhimavaram.",
+    "description": "You are warmly invited to the Upanayanam of Sri Sanjeev Gamini — Sunday, 29 November 2026 · Muhurtham 9:40 AM at Thyagaraja Bhavanam, Bhimavaram.",
     "shareTitle": "Sri Sanjeev Gamini — Upanayanam Invitation",
     "shareTitleNamed": "{{name}}, you are warmly invited to Sri Sanjeev Gamini’s Upanayanam",
-    "shareDescription": "You are warmly invited to the Upanayanam of Sri Sanjeev Gamini — Sunday, 29 November 2026 · Muhurtham 9:40 AM at Vabilisetty’s House, Bhimavaram.",
-    "shareDescriptionNamed": "{{name}}, join us for the sacred thread ceremony on Sunday, 29 November 2026 · Muhurtham 9:40 AM at Vabilisetty’s House, Bhimavaram."
+    "shareDescription": "You are warmly invited to the Upanayanam of Sri Sanjeev Gamini — Sunday, 29 November 2026 · Muhurtham 9:40 AM at Thyagaraja Bhavanam, Bhimavaram.",
+    "shareDescriptionNamed": "{{name}}, join us for the sacred thread ceremony on Sunday, 29 November 2026 · Muhurtham 9:40 AM at Thyagaraja Bhavanam, Bhimavaram."
   },
   "nav": {
     "brand": "Sri Sanjeev Gamini",
@@ -109,7 +109,7 @@
     "muhurthamValue": "9:40 AM",
     "arriveBy": "Please arrive by 8:45 AM",
     "venueLabel": "Venue",
-    "venueValue": "Vabilisetty’s House, Bhimavaram",
+    "venueValue": "Thyagaraja Bhavanam, Bhimavaram",
     "venueHint": "Open the map for the exact pin and parking nearby.",
     "openMaps": "Open in Google Maps",
     "rsvpFirst": "RSVP first",

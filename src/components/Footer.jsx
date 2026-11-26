@@ -39,7 +39,7 @@ export function Footer() {
               {t('footer.rsvp')}
             </a>
             <a
-              href="https://maps.app.goo.gl/F1fnmZoa3XkdBNM36"
+              href="https://maps.app.goo.gl/PuKo7s38WjLfEM2d6"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-ivory"

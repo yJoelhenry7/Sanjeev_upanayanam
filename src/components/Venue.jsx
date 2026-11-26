@@ -3,9 +3,9 @@ import { useTranslation } from 'react-i18next'
 import { Button } from '@/components/ui/button'
 import { RSVP_FORM_URL } from '@/lib/rsvp'
 
-const MAP_LINK = 'https://maps.app.goo.gl/F1fnmZoa3XkdBNM36'
-const MAP_LAT = 16.5410726
-const MAP_LNG = 81.5244988
+const MAP_LINK = 'https://maps.app.goo.gl/PuKo7s38WjLfEM2d6'
+const MAP_LAT = 16.541033
+const MAP_LNG = 81.522866
 
 export function Venue() {
   const { t, i18n } = useTranslation()

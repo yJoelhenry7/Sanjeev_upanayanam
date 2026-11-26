@@ -25,8 +25,8 @@ export function buildPreviewHtml({ origin, url, name }) {
     ? `${name}, you are warmly invited to Sri Sanjeev Gamini’s Upanayanam`
     : 'Sri Sanjeev Gamini — Upanayanam Invitation'
   const description = name
-    ? `${name}, join us for the sacred thread ceremony on Sunday, 29 November 2026 · Muhurtham 9:40 AM at Vabilisetty’s House, Bhimavaram.`
-    : 'You are warmly invited to the Upanayanam of Sri Sanjeev Gamini — Sunday, 29 November 2026 · Muhurtham 9:40 AM at Vabilisetty’s House, Bhimavaram.'
+    ? `${name}, join us for the sacred thread ceremony on Sunday, 29 November 2026 · Muhurtham 9:40 AM at Thyagaraja Bhavanam, Bhimavaram.`
+    : 'You are warmly invited to the Upanayanam of Sri Sanjeev Gamini — Sunday, 29 November 2026 · Muhurtham 9:40 AM at Thyagaraja Bhavanam, Bhimavaram.'
   const image = `${origin}/Family%20Ceremony%20Around%20Sacred%20Fire.png`
   const favicon = `${origin}/favicon-32.png`
 
